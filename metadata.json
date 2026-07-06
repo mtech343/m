@@ -1,0 +1,6 @@
+{
+  "name": "Muscle Build Gym",
+  "description": "Premium high-octane fitness facility in Jhelum, Pakistan. Featuring top-tier equipment, expert trainers, and a hardcore iron atmosphere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
